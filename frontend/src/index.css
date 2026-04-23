@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-cyber-black text-white;
+    font-family: 'Rajdhani', sans-serif;
+  }
+  h1, h2, h3, h4 {
+    @apply font-['Orbitron'] tracking-wider;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-md border border-white/10 rounded-xl overflow-hidden;
+  }
+  .cyber-input {
+    @apply bg-cyber-dark border border-white/10 rounded-lg px-4 py-2 focus:outline-none focus:border-cyber-blue focus:ring-1 focus:ring-cyber-blue transition-all;
+  }
+  .cyber-btn {
+    @apply px-4 py-2 rounded-lg font-bold transition-all duration-300 active:scale-95 disabled:opacity-50;
+  }
+  .cyber-btn-blue {
+    @apply cyber-btn bg-cyber-blue/20 text-cyber-blue border border-cyber-blue hover:bg-cyber-blue hover:text-black hover:shadow-neon-blue;
+  }
+  .cyber-btn-purple {
+    @apply cyber-btn bg-cyber-purple/20 text-cyber-purple border border-cyber-purple hover:bg-cyber-purple hover:text-white hover:shadow-neon-purple;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-cyber-black;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-cyber-dark rounded-full hover:bg-cyber-blue/50;
+}
